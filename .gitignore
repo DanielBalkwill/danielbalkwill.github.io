@@ -6,6 +6,12 @@ prof
 tsconfig.tsbuildinfo
 .obsidian
 .quartz-cache
+content/.claude/
+content/.agents/
+content/.mulch/
+content/.obsidian/
+content/*.bak
+content/*.bak2
 private/
 .replit
 replit.nix

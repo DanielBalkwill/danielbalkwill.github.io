@@ -30,6 +30,9 @@ rsync -a --delete \
   --exclude='joish is a bitch.md' \
   --exclude='why i am novel for ray peat-tards.md' \
   --exclude='note for chris.md' \
+  --exclude='VideoScript - Ray Peat Aspirin Tribute.md' \
+  --exclude='Ray_Peat_Aspirin_Video_Presentation.md' \
+  --exclude='Ray peats coverage of the aspirin action.md' \
   --exclude='NCFA - meeting prep notes.md' \
   --exclude='Critique of notes.md' \
   --exclude='Claude-Workflow.md' \

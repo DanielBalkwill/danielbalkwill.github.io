@@ -27,6 +27,21 @@ rsync -a --delete \
   --exclude='.mulch/' \
   --exclude='.obsidian/' \
   --exclude='.gitattributes' \
+  --exclude='joish is a bitch.md' \
+  --exclude='why i am novel for ray peat-tards.md' \
+  --exclude='note for chris.md' \
+  --exclude='NCFA - meeting prep notes.md' \
+  --exclude='Critique of notes.md' \
+  --exclude='Claude-Workflow.md' \
+  --exclude='Todays timetablel.md' \
+  --exclude='Questions.md' \
+  --exclude='VideoScript - Programming.md' \
+  --exclude='HowAI.md' \
+  --exclude='lol.md' \
+  --exclude='note1.md' \
+  --exclude='Untitled.md' \
+  --exclude='Untitled 1.md' \
+  --exclude='RPE.md' \
   "$VAULT/" "$CONTENT/"
 
 echo "Pushing to GitHub..."

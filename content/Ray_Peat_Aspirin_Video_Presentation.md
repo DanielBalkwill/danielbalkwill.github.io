@@ -24,11 +24,12 @@ tags:
 
 ## HOOK
 
-If you've spent any time in Ray Peat's world — his newsletters, his interviews, the forums and communities that grew around his ideas — you'll know that it generates a whole dietary framework. Orange juice. Raw carrots. Specific protein sources. A strong view on metabolism. A consistent argument against polyunsaturated fats.
+If you've spent any time in Ray Peat's world — his newsletters, his interviews, the forums and communities that grew around his ideas — you'll know that it generates a whole dietary framework. Orange juice. Raw carrots. Specific protein sources. A strong view on metabolism. A consistent argument against polyunsaturated fats. \etc etc
 
-And somewhere in that world, aspirin comes up. Repeatedly. With a specific intensity that doesn't come from mainstream medicine.
 
 This video is about that.
+
+
 
 ---
 
